@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <title>Kapcsolat | Varázslatos otthon</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="stilus.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Varázslatos otthon</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Főoldal</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">A könyvről</a></li>
+          <li class="nav-item"><a class="nav-link" href="chapters.html">Fejezetek</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galéria</a></li>
+          <li class="nav-item"><a class="nav-link" href="reviews.html">Források és vélemények</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Kapcsolat</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="bg-light-gray py-5">
+    <div class="container">
+      <!-- Fejrész -->
+      <div class="text-highlight mb-5">
+        <h1 class="fs-1 mb-3">Kapcsolat</h1>
+        <p class="lead mb-0">Ha megtetszett a könyv és megrendelnéd vagy észrevételed van, írj nekünk.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Űrlapok fül -->
+        <div class="col-lg-8">
+          <div class="card rounded-3 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="card-title h4 mb-4">Küldj üzenetet</h2>
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Név</label>
+                    <input type="text" class="form-control form-control-lg" id="name" placeholder="Teljes név">
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">E-mail cím</label>
+                    <input type="email" class="form-control form-control-lg" id="email" placeholder="pelda@cim.hu">
+                  </div>
+                  <div class="col-12">
+                    <label for="subject" class="form-label">Tárgy</label>
+                    <input type="text" class="form-control form-control-lg" id="subject"
+                      placeholder="Mi az üzeneted tárgya?">
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Üzenet</label>
+                    <textarea id="message" class="form-control" rows="8"
+                      placeholder="Írd ide az üzeneted..."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <p class="form-text mb-3">Ez az űrlap csak bemutató; nincs szerver-oldali feldolgozás.</p>
+                    <button type="submit" class="btn btn-primary btn-lg" id="gomb" disabled>Beküldés</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kontakt infó sidebar -->
+        <div class="col-lg-4">
+          <div class="text-highlight h-100">
+            <h2 class="h4 mb-4">Elérhetőségek</h2>
+            <div class="mb-4">
+              <h3 class="h6 mb-2">E-mail</h3>
+              <p class="mb-0">info@varazslatos-otthon.hu</p>
+            </div>
+            <div class="mb-4">
+              <h3 class="h6 mb-2">Kiadó</h3>
+              <p class="mb-0">Geopen Könyvkiadó</p>
+            </div>
+            <div>
+              <h3 class="h6 mb-2">Közösségi média</h3>
+              <p class="mb-0 small opacity-75">A szerzőnek és a könyvnek nincs hivatalos közösségi média oldala.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Lábrész -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container">
+      <small>&copy; 2025 Kapcsolat — Varázslatos otthon</small>
+    </div>
+  </footer>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,116 @@
+#cimlap {
+  background-color: #7A7A5C;
+  max-width: 100%;
+}
+
+#cim {
+  margin-right: 10px;
+}
+
+.bg-image-faded {
+  position: relative;
+  background-image: url(kepek/hatterkep.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.bg-image-faded::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.6);
+  z-index: 0;
+}
+
+.bg-image-faded > * {
+  position: relative;
+  z-index: 1;
+}
+
+.bg-light-gray {
+  background-color: #eeeeee;
+}
+
+#gomb {
+  align-items: right;
+  background-color: #cc6600;
+  border-color: #ffffb3;
+}
+
+.text-highlight {
+  background-color: hsla(70, 18%, 27%, 0.8);
+  color: #ffffff;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+#oldalszin {
+  background-color: #ffffcc;
+}
+
+#linkszin {
+  color: white;
+}
+
+.slider-container {
+  width: 80%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+
+.slide {
+  flex: 0 0 100%;
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+}
+
+.hero {
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  padding: 60px;
+  width: 100%;
+}
+
+footer a { color: #ddd; }
+
+.gx-6 { --bs-gutter-x: 4rem; }
+.gx-7 { --bs-gutter-x: 5rem; }
+.gx-8 { --bs-gutter-x: 6rem; }
+
+.card {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: none;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 2rem;
+}
+
+.card-title {
+  margin-bottom: 1rem;
+}
+
+.blockquote {
+  font-style: italic;
+  border-left: 4px solid #ccc;
+  padding-left: 1rem;
+  color: #555;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
